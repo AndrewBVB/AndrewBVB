@@ -1,23 +1,61 @@
+<div align="left">
+
 # Andrei Cristian Calciu
+### Web Developer & IT Support
 
-**Web Developer & IT** · WordPress, e-commerce e Python
+**WordPress & WooCommerce · Python & Django · Applicazioni web**
 
-Laureato in Scienze e Tecnologie Multimediali. Mi occupo di sviluppo web, applicazioni e supporto informatico, con conoscenze di AI, machine learning e sicurezza informatica.
+Sviluppo siti web, e-commerce e applicazioni, affiancando alla realizzazione delle interfacce la gestione tecnica delle piattaforme e il supporto agli utenti.
 
-## Progetti
+[Progetti](#progetti-selezionati) · [Competenze](#competenze) · [Formazione](#formazione)
 
-### [Heart Care](https://github.com/AndrewBVB/heart-care) · In sviluppo
-Progetto personale in Python e Django dedicato ai percorsi terapeutici digitali e alla comunicazione tra pazienti e cliniche.
+</div>
 
-### [Oblividia](https://github.com/AndrewBVB/oblividia) · Web, software e AI
-Sito di presentazione delle mie competenze e dei servizi di sviluppo web, software, automazioni AI e supporto IT. Realizzato con HTML, CSS e JavaScript.
+---
 
-### [Edilizialeggera](https://github.com/AndrewBVB/edilizialeggera) · E-commerce
-Sviluppo e gestione di [edilizialeggera.com](https://edilizialeggera.com) con WordPress e WooCommerce: personalizzazioni PHP, SEO tecnica, chatbot AI in Python e manutenzione della piattaforma.
+## Profilo
+
+Sono laureato in **Scienze e Tecnologie Multimediali all’Università di Udine**. Ho esperienza nello sviluppo e nella gestione di un e-commerce aziendale, nelle personalizzazioni WordPress e nell’integrazione di un chatbot AI con Python.
+
+Il mio lavoro comprende anche manutenzione, backup, aggiornamenti e **supporto IT per postazioni, periferiche e connettività di rete e Wi-Fi**. Nei progetti personali approfondisco lo sviluppo di applicazioni con Python e Django.
+
+## Progetti selezionati
+
+### [Edilizialeggera — E-commerce](https://github.com/AndrewBVB/edilizialeggera)
+**Progetto professionale · WordPress, WooCommerce, PHP, Python, SQL**
+
+Sviluppo e gestione di un sito e-commerce: personalizzazioni web e backend PHP, integrazione di un chatbot AI, SEO tecnica con Google Search Console e manutenzione della piattaforma.
+
+[Visita il sito](https://edilizialeggera.com) · [Il mio contributo](https://github.com/AndrewBVB/edilizialeggera#il-mio-contributo)
+
+### [Heart Care — Piattaforma HealthTech](https://github.com/AndrewBVB/heart-care)
+**Progetto personale in sviluppo · Python, Django**
+
+Applicazione web dedicata ai percorsi terapeutici e alla comunicazione tra pazienti e cliniche. La demo locale comprende ruoli distinti, piani di cura, attività, diario del paziente e appuntamenti.
+
+[Presentazione e funzionalità](https://github.com/AndrewBVB/heart-care)
+
+### [Oblividia — Sito di presentazione](https://github.com/AndrewBVB/oblividia)
+**Progetto personale · HTML, CSS, JavaScript**
+
+Sito dedicato alle mie competenze in sviluppo web, software, AI e supporto IT, con contenuti in italiano e inglese e dimostrazioni interattive dell’interfaccia.
+
+[Codice e istruzioni per l’anteprima](https://github.com/AndrewBVB/oblividia)
 
 ## Competenze
-- Python, JavaScript, HTML5, CSS3, SQL, PHP e Lua con Solar2D.
-- Django, WordPress, WooCommerce e integrazioni API/JSON.
-- Figma, Adobe Photoshop e video editing.
-- Assistenza agli utenti, postazioni di lavoro, periferiche, reti e Wi-Fi.
-- Conoscenze di intelligenza artificiale, machine learning e sicurezza informatica.
+
+| Ambito | Tecnologie e attività |
+| :--- | :--- |
+| **Sviluppo web** | Python, JavaScript, HTML5, CSS3, SQL; PHP per personalizzazioni backend |
+| **Piattaforme e integrazioni** | WordPress, WooCommerce, Django, API/JSON, chatbot AI |
+| **Applicazioni** | Lua con Solar2D |
+| **Supporto IT** | Assistenza utenti, postazioni di lavoro, software, periferiche, reti e Wi-Fi |
+| **Grafica e contenuti** | Figma, Adobe Photoshop, video editing |
+
+**Conoscenze complementari:** intelligenza artificiale, machine learning e sicurezza informatica; Docker utilizzato nei corsi universitari.
+
+## Formazione
+
+- **Laurea triennale in Scienze e Tecnologie Multimediali** — Università di Udine, 2024.
+- **Corsi universitari in Data Engineering e AI** — Università Ca’ Foscari Venezia: machine learning, gestione dei dati, cloud computing e sicurezza web e dei sistemi.
+
