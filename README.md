@@ -42,6 +42,13 @@ Sito dedicato alle mie competenze in sviluppo web, software, AI e supporto IT, c
 
 [Codice e istruzioni per l’anteprima](https://github.com/AndrewBVB/oblividia)
 
+### [UEM — Applicazione per Varnext](https://github.com/AndrewBVB/varnext-uem)
+**Progetto aziendale · Lua, Solar2D**
+
+Prototipo applicativo dedicato ai contenuti aziendali e alla raccolta di feedback: navigazione tra schermate, questionari a scelta singola e multipla, eventi touch e transizioni dell’interfaccia.
+
+[Presentazione del progetto](https://github.com/AndrewBVB/varnext-uem)
+
 ## Competenze
 
 | Ambito | Tecnologie e attività |
